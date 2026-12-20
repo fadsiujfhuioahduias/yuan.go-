@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YuanGo — Выкуп из Китая · Poizon</title>
+  <meta name="description" content="YuanGo — выкуп товаров из Китая через Poizon. Быстро, прозрачно, с доставкой по России.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <div class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M4 7.5L12 3l8 4.5v9L12 21l-8-4.5v-9z" stroke="white" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M12 3v18" stroke="white" stroke-width="1.5" opacity="0.7"/>
+            <path d="M4 7.5l8 4.5 8-4.5" stroke="white" stroke-width="1.5" opacity="0.7"/>
+          </svg>
+        </div>
+        <span>YuanGo</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Главная</a></li>
+        <li><a href="#how">Как заказать</a></li>
+        <li><a href="#price">Цены</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">Выкуп товаров из Китая</div>
+          <h1>Товары из <span>Poizon</span><br>с доставкой по РФ</h1>
+          <p class="hero-lead">
+            Выбираете нужную вещь в приложении Poizon — я выкупаю её и организую доставку по России. 
+            Прозрачный расчёт стоимости, без скрытых комиссий. Работаю быстро и по делу.
+          </p>
+          <div class="hero-actions">
+            <a href="#how" class="btn btn-primary">Как заказать</a>
+            <a href="#contact" class="btn btn-ghost">Написать</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="photo.jpg" alt="Александр Ляшенко" class="hero-avatar">
+          <h3>Александр Ляшенко</h3>
+          <p>YuanGo · Выкуп и доставка из Китая</p>
+          <div class="hero-tags">
+            <span>Poizon</span>
+            <span>Доставка по РФ</span>
+            <span>Прозрачные цены</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <div class="section-head">
+          <h2>Как заказать</h2>
+          <p>Весь процесс занимает несколько простых шагов. От вас нужна только ссылка на товар.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h3>Выберите товар</h3>
+            <p>Откройте приложение <strong>Poizon (得物)</strong> и найдите нужную вещь.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h3>Скопируйте ссылку</h3>
+            <p>Нажмите кнопку <strong>«Поделиться»</strong> (правый верхний угол) → <strong>«Скопировать ссылку»</strong>.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h3>Отправьте мне</h3>
+            <p>Пришлите ссылку в личные сообщения. Я проверю наличие и рассчитаю стоимость.</p>
+          </div>
+        </div>
+
+        <div class="shots">
+          <figure class="shot">
+            <img src="poizon1.jpg" alt="Страница товара в Poizon">
+            <figcaption>Страница товара в приложении Poizon</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="poizon2.jpg" alt="Кнопка Поделиться">
+            <figcaption>Кнопка «Поделиться» → «Скопировать ссылку»</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="price">
+      <div class="container">
+        <div class="section-head">
+          <h2>Стоимость и расчёт</h2>
+          <p>Честный расчёт без сюрпризов. Вы заранее понимаете, сколько заплатите.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="conditions">
+            <div class="cond-card">
+              <h4>Из чего складывается цена</h4>
+              <p>Стоимость товара в юанях × актуальный курс + доставка + фиксированная комиссия.</p>
+            </div>
+            <div class="cond-card">
+              <h4>Доставка по России</h4>
+              <p><strong style="color:var(--text)">700 ₽ за кг</strong>. Отправляю в любой город РФ.</p>
+            </div>
+            <div class="cond-card">
+              <h4>Комиссия за заказ</h4>
+              <p><strong style="color:var(--text)">500 ₽</strong> — фиксированная сумма за один заказ.</p>
+            </div>
+            <div class="cond-card">
+              <h4>Что нужно от вас</h4>
+              <p>Ссылка на товар из Poizon. После расчёта — оплата, и я приступаю к выкупу.</p>
+            </div>
+          </div>
+
+          <div class="calc-card">
+            <h3>Калькулятор заказа</h3>
+            <p>Примерный расчёт. Точная сумма подтверждается перед оплатой.</p>
+            <div class="form-row two">
+              <div>
+                <label for="yuanPrice">Цена товара (¥)</label>
+                <input type="number" id="yuanPrice" placeholder="Например 239" min="0" step="0.01">
+              </div>
+              <div>
+                <label for="weight">Вес (кг)</label>
+                <input type="number" id="weight" placeholder="Например 0.5" min="0" step="0.1">
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="rate">Курс юаня (₽)</label>
+              <input type="number" id="rate" value="12.40" min="1" step="0.01">
+            </div>
+            <button class="btn btn-primary" style="width:100%;" onclick="calcOrder()">Рассчитать</button>
+            <div class="calc-result" id="calcResult">
+              <div class="calc-line"><span>Стоимость товара</span><span id="resGoods">— ₽</span></div>
+              <div class="calc-line"><span>Доставка (700 ₽/кг)</span><span id="resShip">— ₽</span></div>
+              <div class="calc-line"><span>Комиссия</span><span id="resFee">500 ₽</span></div>
+              <div class="calc-line total"><span>Итого</span><span id="resTotal">— ₽</span></div>
+            </div>
+            <p class="rate-note">Курс ориентировочный. Фактический курс фиксируется в момент подтверждения заказа.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2>Галерея</h2>
+          <p>Примеры товаров и процесс работы.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="poizon1.jpg" alt="Пример товара">
+            <figcaption>Пример товара в Poizon</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="poizon2.jpg" alt="Как скопировать ссылку">
+            <figcaption>Как скопировать ссылку</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="qr-max.png" alt="Связь в Max">
+            <figcaption>Быстрая связь · QR Max</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Контакты</h2>
+          <p>Напишите, чтобы оформить заказ или задать вопрос. Отвечаю быстро.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a class="contact-link" href="mailto:al3549111@gmail.com">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+              <div>
+                <span>Email</span>
+                <small>al3549111@gmail.com</small>
+              </div>
+            </a>
+            <a class="contact-link" href="https://vk.ru/svyatoyvalent1n" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" style="fill: currentColor; stroke: none;"><path d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93v6.14C2 20.67 3.33 22 8.93 22h6.14C20.67 22 22 20.67 22 15.07V8.93C22 3.33 20.67 2 15.07 2zm3.27 14.3h-1.46c-.55 0-.72-.44-1.71-1.45-.86-.85-1.24-.96-1.46-.96-.3 0-.38.09-.38.51v1.33c0 .37-.12.59-1.1.59-1.62 0-3.42-.98-4.69-2.81-1.91-2.82-2.43-4.94-2.43-5.38 0-.22.09-.42.51-.42h1.46c.38 0 .52.17.67.57.74 2.15 1.98 4.03 2.49 4.03.19 0 .28-.09.28-.57v-2.19c-.06-1.02-.6-1.11-.6-1.48 0-.17.14-.34.37-.34h2.3c.32 0 .43.17.43.54v2.95c0 .32.14.43.23.43.19 0 .34-.11.69-.46 1.07-1.2 1.84-3.05 1.84-3.05.1-.22.27-.42.65-.42h1.46c.44 0 .53.23.44.54-.18.86-1.97 3.38-1.97 3.38-.16.26-.22.38 0 .67.16.22.69.67 1.04 1.08.65.74 1.14 1.36 1.28 1.79.13.43-.08.65-.5.65z"/></svg>
+              <div>
+                <span>ВКонтакте</span>
+                <small>vk.ru/svyatoyvalent1n</small>
+              </div>
+            </a>
+            <a class="contact-link" href="#gallery">
+              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+              <div>
+                <span>Max</span>
+                <small>QR-код в разделе «Галерея»</small>
+              </div>
+            </a>
+          </div>
+
+          <div class="form-card">
+            <h3>Форма обратной связи</h3>
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <label for="name">Имя</label>
+                <input type="text" id="name" name="name" placeholder="Как вас зовут" required>
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-row">
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" placeholder="Ссылка на товар или ваш вопрос..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Отправить</button>
+              <div class="form-msg" id="formMsg"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        © 2026 YuanGo · Александр Ляшенко
+      </div>
+      <div class="footer-socials">
+        <a class="social" href="https://vk.ru/svyatoyvalent1n" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте">
+          <svg viewBox="0 0 24 24"><path d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93v6.14C2 20.67 3.33 22 8.93 22h6.14C20.67 22 22 20.67 22 15.07V8.93C22 3.33 20.67 2 15.07 2zm3.27 14.3h-1.46c-.55 0-.72-.44-1.71-1.45-.86-.85-1.24-.96-1.46-.96-.3 0-.38.09-.38.51v1.33c0 .37-.12.59-1.1.59-1.62 0-3.42-.98-4.69-2.81-1.91-2.82-2.43-4.94-2.43-5.38 0-.22.09-.42.51-.42h1.46c.38 0 .52.17.67.57.74 2.15 1.98 4.03 2.49 4.03.19 0 .28-.09.28-.57v-2.19c-.06-1.02-.6-1.11-.6-1.48 0-.17.14-.34.37-.34h2.3c.32 0 .43.17.43.54v2.95c0 .32.14.43.23.43.19 0 .34-.11.69-.46 1.07-1.2 1.84-3.05 1.84-3.05.1-.22.27-.42.65-.42h1.46c.44 0 .53.23.44.54-.18.86-1.97 3.38-1.97 3.38-.16.26-.22.38 0 .67.16.22.69.67 1.04 1.08.65.74 1.14 1.36 1.28 1.79.13.43-.08.65-.5.65z"/></svg>
+        </a>
+        <a class="social" href="mailto:al3549111@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" style="fill:none;stroke:currentColor;stroke-width:2;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const navLinks = document.getElementById('navLinks');
+    burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    function calcOrder() {
+      const yuan = parseFloat(document.getElementById('yuanPrice').value) || 0;
+      const weight = parseFloat(document.getElementById('weight').value) || 0;
+      const rate = parseFloat(document.getElementById('rate').value) || 12.40;
+      const fee = 500;
+      const shipPerKg = 700;
+
+      const goods = Math.round(yuan * rate);
+      const ship = Math.round(weight * shipPerKg);
+      const total = goods + ship + fee;
+
+      document.getElementById('resGoods').textContent = goods.toLocaleString('ru-RU') + ' ₽';
+      document.getElementById('resShip').textContent = ship.toLocaleString('ru-RU') + ' ₽';
+      document.getElementById('resFee').textContent = fee.toLocaleString('ru-RU') + ' ₽';
+      document.getElementById('resTotal').textContent = total.toLocaleString('ru-RU') + ' ₽';
+    }
+
+    const form = document.getElementById('contactForm');
+    const formMsg = document.getElementById('formMsg');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      formMsg.className = 'form-msg';
+
+      if (!name || !email || !message) {
+        formMsg.textContent = 'Заполните все поля.';
+        formMsg.classList.add('err');
+        return;
+      }
+
+      if (!email.includes('@')) {
+        formMsg.textContent = 'Введите корректный email (должен содержать @).';
+        formMsg.classList.add('err');
+        return;
+      }
+
+      const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRe.test(email)) {
+        formMsg.textContent = 'Введите корректный email.';
+        formMsg.classList.add('err');
+        return;
+      }
+
+      formMsg.textContent = 'Спасибо! Сообщение принято. Отвечу в ближайшее время.';
+      formMsg.classList.add('ok');
+      form.reset();
+    });
+
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      const scrollY = window.pageYOffset + 100;
+      sections.forEach(sec => {
+        const top = sec.offsetTop;
+        const height = sec.offsetHeight;
+        const id = sec.getAttribute('id');
+        const link = document.querySelector('.nav-links a[href="#' + id + '"]');
+        if (link) {
+          if (scrollY >= top && scrollY < top + height) link.classList.add('active');
+          else link.classList.remove('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
